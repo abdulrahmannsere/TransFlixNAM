@@ -1,0 +1,2 @@
+import {useEffect} from "react"; import {useLocation} from "wouter"; import {getUser} from "../lib/store";
+export default function Index(){const [,loc]=useLocation();useEffect(()=>{getUser().then(u=>loc(u?"/home":"/login"))},[]);return <div className="min-h-screen bg-black flex items-center justify-center"><div className="spinner"/></div>}

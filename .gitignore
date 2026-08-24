@@ -1,0 +1,25 @@
+node_modules/
+dist/
+
+data/
+*.db
+*.db-shm
+*.db-wal
+
+.env
+.env.*
+
+npm-debug.log*
+*.log
+
+.DS_Store
+
+# Local development backups
+*.backup
+*.backup2
+*.before-*
+*.history-backup
+*.scroll-backup
+*.pre-*
+*.responsive-backup
+*.backup-*
