@@ -36,6 +36,7 @@ CREATE TABLE IF NOT EXISTS episodes(
   UNIQUE(season_id,episode_number)
 );`);
 const app=new Hono();
+app.get("/api/health",c=>c.json({ok:true,status:"healthy"}));
 const uploadRoot=path.resolve(process.env.UPLOAD_DIR||path.join(process.env.HOME||".","storage","shared","TransFlixNAM"));
 const moviesRoot=path.join(uploadRoot,"movies");
 const postersRoot=path.join(uploadRoot,"posters");
